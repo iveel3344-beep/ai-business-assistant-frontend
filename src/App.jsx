@@ -158,7 +158,7 @@ function App() {
       formData.append("username", email);
       formData.append("password", password);
 
-      const response = await fetch(`${API_URL}/auth/login`, {
+      const response = await fetch(`${API_URL}/auth/token`, {
         method: "POST",
         headers: {
           "Content-Type": "application/x-www-form-urlencoded",
