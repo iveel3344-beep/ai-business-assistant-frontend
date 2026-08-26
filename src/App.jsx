@@ -158,7 +158,7 @@ function App() {
       formData.append("username", email);
       formData.append("password", password);
 
-      const response = await fetch(`${API_URL}/auth/token`, {
+      const response = await fetch(`${API_URL}/auth/login`, {
         method: "POST",
         headers: {
           "Content-Type": "application/x-www-form-urlencoded",
@@ -231,7 +231,7 @@ function App() {
     formData.append("password", password);
 
     const response = await fetch(
-      `${API_URL}/auth/token`,
+      `${API_URL}/auth/login`,
       {
         method: "POST",
         headers: {
@@ -283,13 +283,13 @@ function App() {
 
     try {
       const response = await fetch(
-        `${API_URL}/dashboard/stats`,
-        {
-          headers: {
-            Authorization: `Bearer ${token}`,
-          },
-        }
-      );
+  `${API_URL}/dashboard/stats`,
+  {
+    headers: {
+      Authorization: `Bearer ${token}`,
+    },
+  }
+);
 
       if (response.status === 401) {
         handleUnauthorized("dashboard/stats");
