@@ -231,7 +231,7 @@ function App() {
     formData.append("password", password);
 
     const response = await fetch(
-      `${API_URL}/auth/login`,
+      `${API_URL}/auth/token`,
       {
         method: "POST",
         headers: {
