@@ -326,7 +326,7 @@ function App() {
 
   try {
     const response = await fetch(
-      `${API_URL}/business/me`,
+      `${API_URL}/business/`,
       {
         method: "GET",
         headers: {
