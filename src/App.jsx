@@ -1930,7 +1930,7 @@ if (needsBusinessSetup) {
 
   function renderPage() {
     if (page === "Dashboard") {
-      return <DashboardPage />;
+      return <DashboardPage ();
     }
 
     if (page === "Chat") {
@@ -1944,15 +1944,15 @@ if (needsBusinessSetup) {
     }
 
     if (page === "Products") {
-      return <ProductsPage />;
+      return <ProductsPage ();
     }
 
     if (page === "Leads") {
-      return <LeadsPage />;
+      return <LeadsPage ();
     }
 
     if (page === "Appointments") {
-      return <AppointmentsPage />;
+      return <AppointmentsPage ();
     }
 
     if (page === "Knowledge") {
